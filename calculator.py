@@ -5,14 +5,14 @@ class Calculator:
   first_num = ""
   second_num = ""
 
-  def add():
+  def add(self):
     pass
 
-  def subtract():
+  def subtract(self):
     pass
 
-  def multiply():
+  def multiply(self):
     pass
 
-  def divide():
+  def divide(self):
     pass
